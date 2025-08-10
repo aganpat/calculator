@@ -7,12 +7,13 @@ All functions include proper error handling and documentation.
 """
 
 
-def add_numbers(first_number: float, second_number: float) -> float:
+def add_numbers(first_number2: float, second_number2: float) -> float:
     """
     Add two numbers together.
+    comment by ganpat in this function
     
     Args:
-        first_number (float): The first number to add
+        first_number (float): The first number to add 
         second_number (float): The second number to add
         
     Returns:
@@ -24,7 +25,7 @@ def add_numbers(first_number: float, second_number: float) -> float:
         >>> add_numbers(-2, 7)
         5.0
     """
-    return first_number + second_number
+    return first_number2 + second_number2
 
 
 def subtract_numbers(first_number: float, second_number: float) -> float:
